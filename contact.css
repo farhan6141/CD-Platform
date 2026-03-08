@@ -1,0 +1,157 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+width:100%;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:50px 20px;
+position:relative;
+}
+
+/* HOME BUTTON */
+
+.home{
+position:absolute;
+top:20px;
+left:20px;
+
+display:flex;
+align-items:center;
+gap:8px;
+
+padding:10px 18px;
+background:#0077ff;
+color:white;
+text-decoration:none;
+border-radius:6px;
+
+font-size:14px;
+transition:0.3s;
+}
+
+.home i{
+font-size:15px;
+}
+
+.home:hover{
+background: #0056c7;
+transform:translateY(-2px);
+}
+
+/* TITLE */
+
+.contact-title{
+font-size:40px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.contact-subtitle{
+color:gray;
+margin-bottom:40px;
+}
+
+/* CONTACT CONTAINER */
+
+.contact-container{
+display:flex;
+width:900px;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+border-radius:10px;
+overflow:hidden;
+}
+
+/* LEFT SIDE */
+
+.contact-info{
+width:45%;
+background: #0077ff;
+color:white;
+padding:40px;
+}
+
+
+
+.contact-info h2{
+margin-bottom:20px;
+}
+
+.contact-info p{
+margin-bottom:10px;
+line-height:1.5;
+}
+
+/* RIGHT SIDE */
+
+.contact-form{
+width:55%;
+padding:40px;
+}
+
+.contact-form form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+/* INPUTS */
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border:1px solid #ddd;
+border-radius:5px;
+font-size:14px;
+outline:none;
+}
+
+/* BUTTON */
+
+.contact-form button{
+padding:12px;
+background: #0077ff;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact-form button:hover{
+background: #0056c7;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+.contact-container{
+flex-direction:column;
+width:100%;
+}
+
+.contact-info{
+width:100%;
+}
+
+.contact-form{
+width:100%;
+}
+
+}

@@ -1,0 +1,237 @@
+/* -------- RESET -------- */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+
+/* -------- BODY -------- */
+
+body{
+background:#fbfbfb;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+flex-direction:column;
+}
+
+
+/* -------- CONTAINER -------- */
+
+.container{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+
+}
+
+
+/* -------- BRAND LOGO -------- */
+
+.brand{
+display:flex;
+align-items:center;
+justify-content:center;
+margin-bottom:20px;
+}
+
+.brand #logo2{
+  border: 1px solid transparent;
+  transition: 0.3s;
+  height: 50px;
+  width: auto;
+  display: block;
+  margin-bottom: 5px;
+}
+
+
+/* -------- CARD -------- */
+
+.card{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+background:#fff;
+width:480px;   /* pehle 400px tha */
+padding:15px 30px 18px 30px ;  /* padding thoda kam */
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+/* -------- HEADING -------- */
+
+.card h2{
+font-size:20px;
+margin-bottom:15px;
+color:#111;
+}
+
+/* -------- FORM ROW -------- */
+
+.row{
+display:flex;
+gap:30px;
+}
+
+.input-group{
+flex:1;
+}
+
+
+/* -------- LABEL -------- */
+
+label{
+display:block;
+font-weight:600;
+margin-bottom:4px;  /* pehle 6px tha */
+font-size:13px;
+color:#333;
+}
+
+
+/* -------- INPUT -------- */
+
+input{
+width:100%;
+padding:7px 10px;   /* pehle 10px 12px tha */
+border:1px solid #bbb;
+border-radius:6px;
+margin-bottom:14px; /* thoda gap kam */
+font-size:14px;
+outline:none;
+transition:0.3s;
+}
+
+input:focus{
+border-color:#4a376b;
+box-shadow:0 0 5px rgba(74,55,107,0.3);
+}
+
+
+/* -------- BUTTON -------- */
+
+#continue-btn{
+width:100%;
+background: #0077ff;
+color:white;
+padding:10px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+border:none;
+}
+
+#continue-btn:hover{
+background: #0056c7;
+}
+
+
+/* -------- TERMS -------- */
+
+.terms{
+font-size:12px;
+color:#555;
+margin-top:15px;
+line-height:1.4;
+}
+
+.terms a{
+color:#0066c0;
+text-decoration:none;
+}
+
+.terms a:hover{
+text-decoration:underline;
+}
+
+
+/* -------- DIVIDER -------- */
+
+hr{
+border:none;
+border-top:1px solid #ddd;
+margin:18px 0 15px;
+}
+
+
+/* -------- LOGIN TEXT -------- */
+
+.new-user{
+text-align:center;
+font-size:14px;
+margin-bottom:10px;
+font-weight:550;
+}
+
+
+/* -------- LOGIN BUTTON -------- */
+
+.create-btn{
+font-size:15px;
+display:block;
+text-align:center;
+background:#f0f0f0;
+color:#111;
+padding:10px 15px;   /* yaha padding badhao */
+border-radius:8px;
+border:1px solid #bbb;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.create-btn:hover{
+background:#e6e6e6;
+transform:scale(1.02);
+}
+
+
+/* -------- FOOTER -------- */
+
+footer{
+text-align:center;
+margin-top:30px;
+font-size:12px;
+}
+
+footer a{
+color:#0066c0;
+text-decoration:none;
+margin:0 10px;
+}
+
+footer a:hover{
+text-decoration:underline;
+}
+
+footer p{
+color:#555;
+margin-top:10px;
+}
+
+
+/* -------- MOBILE RESPONSIVE -------- */
+
+@media(max-width:500px){
+
+.row{
+flex-direction:column;
+}
+
+.card{
+width:110%;
+}
+.row{
+gap:2px;
+}
+
+}

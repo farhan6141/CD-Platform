@@ -1,0 +1,213 @@
+/* ---------- RESET ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- BODY ---------- */
+
+body {
+  background: #fbfbfb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- LOGIN CARD ---------- */
+
+.login-card {
+  background: #fff;
+  width: 420px;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------- LOGO ---------- */
+
+.login-brand {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.login-logo {
+  height: 50px;
+  width: auto;
+}
+
+/* ---------- TITLE ---------- */
+
+.login-title {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+/* ---------- FORM ---------- */
+
+.login-form {
+  width: 100%;
+}
+
+/* ---------- INPUT GROUP ---------- */
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* ---------- LABEL ---------- */
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+/* ---------- INPUT ---------- */
+
+.form-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.3);
+}
+
+/* ---------- LOGIN BUTTON ---------- */
+
+.login-button {
+  width: 100%;
+  margin-top: 10px;
+
+  background: #0077ff;
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #0056c7;
+}
+
+/* ---------- DIVIDER ---------- */
+
+.form-divider {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 18px 0 15px;
+}
+
+/* ---------- FORGOT PASSWORD ---------- */
+
+.forgot-password {
+  width: 100%;
+  text-align: right;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.forgot-password a {
+  color: #0077ff;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- REGISTER TEXT ---------- */
+
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 550;
+}
+
+/* ---------- REGISTER BUTTON ---------- */
+
+.register-button {
+    font-size: 15px;
+    display: block;
+    text-align: center;
+    background: #f0f0f0;
+    color: #111;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+#continue-btn:hover{
+background: #0056c7;
+}
+.register-button:hover {
+  background: #e6e6e6;
+  transform: scale(1.02);
+}
+
+/* ---------- FOOTER ---------- */
+
+.login-footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 12px;
+}
+
+.footer-links a {
+  color: #0066c0;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 500px) {
+  .login-card {
+    width: 90%;
+    padding: 20px;
+  }
+}
